@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicios | Mi Sitio Web</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <div class="contenedor">
+        <!-- Menú lateral -->
+        <nav class="menu-lateral">
+            <h2>Menú</h2>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="productos.html">Productos</a></li>
+                <li><a href="servicios.html" class="activo">Servicios</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+
+        <!-- Contenido principal -->
+        <main class="contenido-principal">
+            <h1>Nuestros Servicios</h1>
+            
+            <div class="servicios-grid">
+                <div class="servicio-card">
+                    <div class="servicio-icono">💻</div>
+                    <h3>Desarrollo Web</h3>
+                    <p>Creación de sitios web modernos, responsivos y optimizados para tu negocio.</p>
+                    <ul class="servicio-lista">
+                        <li>✓ Diseño personalizado</li>
+                        <li>✓ Responsive design</li>
+                        <li>✓ SEO optimizado</li>
+                    </ul>
+                    <button class="btn" onclick="solicitarServicio('Desarrollo Web')">Solicitar</button>
+                </div>
+
+                <div class="servicio-card">
+                    <div class="servicio-icono">📱</div>
+                    <h3>Aplicaciones Móviles</h3>
+                    <p>Desarrollo de apps nativas e híbridas para iOS y Android.</p>
+                    <ul class="servicio-lista">
+                        <li>✓ Apps nativas</li>
+                        <li>✓ Cross-platform</li>
+                        <li>✓ UI/UX moderno</li>
+                    </ul>
+                    <button class="btn" onclick="solicitarServicio('Aplicaciones Móviles')">Solicitar</button>
+                </div>
+
+                <div class="servicio-card">
+                    <div class="servicio-icono">☁️</div>
+                    <h3>Cloud Computing</h3>
+                    <p>Soluciones en la nube para escalar tu negocio sin límites.</p>
+                    <ul class="servicio-lista">
+                        <li>✓ AWS/Azure/GCP</li>
+                        <li>✓ Migración cloud</li>
+                        <li>✓ Optimización costos</li>
+                    </ul>
+                    <button class="btn" onclick="solicitarServicio('Cloud Computing')">Solicitar</button>
+                </div>
+
+                <div class="servicio-card">
+                    <div class="servicio-icono">🔒</div>
+                    <h3>Seguridad Informática</h3>
+                    <p>Protege tus datos y sistemas contra amenazas cibernéticas.</p>
+                    <ul class="servicio-lista">
+                        <li>✓ Auditoría seguridad</li>
+                        <li>✓ Protección datos</li>
+                        <li>✓ Respuesta incidentes</li>
+                    </ul>
+                    <button class="btn" onclick="solicitarServicio('Seguridad Informática')">Solicitar</button>
+                </div>
+            </div>
+
+            <!-- Notificación de solicitud -->
+            <div id="notificacion" class="notificacion"></div>
+        </main>
+    </div>
+
+    <footer class="pie-pagina">
+        <p>&copy; 2025 Mi Sitio Web. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="js/funciones.js"></script>
+</body>
+</html>

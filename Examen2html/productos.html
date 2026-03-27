@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos | Mi Sitio Web</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <div class="contenedor">
+        <!-- Menú lateral -->
+        <nav class="menu-lateral">
+            <h2>Menú</h2>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="productos.html" class="activo">Productos</a></li>
+                <li><a href="servicios.html">Servicios</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+
+        <!-- Contenido principal -->
+        <main class="contenido-principal">
+            <h1>Nuestros Productos</h1>
+            
+            <div class="productos-destacados">
+                <div class="producto-card">
+                    <img src="https://www.santanderopenacademy.com/content/dam/becasmicrosites/01-soa-blog/trabajo_del_futuro/trabajo_del_futuro.png" 
+                         alt="Producto Premium">
+                    <h3>Producto Premium</h3>
+                    <p>Descripción del producto destacado. Calidad y garantía asegurada.</p>
+                    <p class="precio">$299.99</p>
+                    <button class="btn" onclick="agregarAlCarrito('Producto Premium', 299.99)">Comprar</button>
+                </div>
+                <div class="producto-card">
+                    <img src="https://www.oscoo.com/wp-content/uploads/2024/10/800x600-RAM_1.webp" 
+                         alt="Producto Especial">
+                    <h3>Producto Especial</h3>
+                    <p>Lo mejor en tecnología con los últimos avances del mercado.</p>
+                    <p class="precio">$199.99</p>
+                    <button class="btn" onclick="agregarAlCarrito('Producto Especial', 199.99)">Comprar</button>
+                </div>
+                <div class="producto-card">
+                    <img src="https://static.s123-cdn-static-c.com/uploads/3399482/2000_5ea77470c5e0d.png" 
+                         alt="Producto Exclusivo">
+                    <h3>Producto Exclusivo</h3>
+                    <p>Edición limitada con características únicas y diseño innovador.</p>
+                    <p class="precio">$399.99</p>
+                    <button class="btn" onclick="agregarAlCarrito('Producto Exclusivo', 399.99)">Comprar</button>
+                </div>
+            </div>
+
+            <!-- Carrito de compras -->
+            <div class="carrito">
+                <h2>Carrito de Compras</h2>
+                <div id="lista-carrito">
+                    <p class="carrito-vacio">No hay productos en el carrito</p>
+                </div>
+                <div class="carrito-total">
+                    <strong>Total: $<span id="total-carrito">0</span></strong>
+                    <button class="btn-vaciar" onclick="vaciarCarrito()">Vaciar Carrito</button>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <footer class="pie-pagina">
+        <p>&copy; 2025 Mi Sitio Web. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="js/funciones.js"></script>
+</body>
+</html>

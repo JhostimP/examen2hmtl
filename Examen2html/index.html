@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio | Mi Sitio Web</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <div class="contenedor">
+        <!-- Menú lateral -->
+        <nav class="menu-lateral">
+            <h2>Menú</h2>
+            <ul>
+                <li><a href="index.html" class="activo">Inicio</a></li>
+                <li><a href="productos.html">Productos</a></li>
+                <li><a href="servicios.html">Servicios</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+
+        <!-- Contenido principal -->
+        <main class="contenido-principal">
+            <h1>Panel de Control</h1>
+            
+            <!-- Tabla de datos -->
+            <div class="tabla-contenedor">
+                <h2>Listado de Productos</h2>
+                <table class="tabla-datos">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Producto</th>
+                            <th>Categoría</th>
+                            <th>Precio</th>
+                            <th>Stock</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>001</td>
+                            <td>Laptop Gamer</td>
+                            <td>Electrónica</td>
+                            <td>$1,299.99</td>
+                            <td>15</td>
+                        </tr>
+                        <tr>
+                            <td>002</td>
+                            <td>Mouse Inalámbrico</td>
+                            <td>Accesorios</td>
+                            <td>$45.50</td>
+                            <td>42</td>
+                        </tr>
+                        <tr>
+                            <td>003</td>
+                            <td>Teclado Mecánico</td>
+                            <td>Accesorios</td>
+                            <td>$89.99</td>
+                            <td>28</td>
+                        </tr>
+                        <tr>
+                            <td>004</td>
+                            <td>Monitor 24"</td>
+                            <td>Electrónica</td>
+                            <td>$199.99</td>
+                            <td>10</td>
+                        </tr>
+                        <tr>
+                            <td>005</td>
+                            <td>Auriculares Bluetooth</td>
+                            <td>Audio</td>
+                            <td>$79.99</td>
+                            <td>35</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Sección de imágenes con links externos -->
+            <div class="galeria">
+                <h2>Galería</h2>
+                <div class="imagenes-container">
+                    <div class="tarjeta-imagen">
+                        <img src="https://www.santanderopenacademy.com/content/dam/becasmicrosites/01-soa-blog/trabajo_del_futuro/trabajo_del_futuro.png" 
+                             alt="Trabajo del Futuro">
+                        <p>Trabajo del Futuro</p>
+                    </div>
+                    <div class="tarjeta-imagen">
+                        <img src="https://www.oscoo.com/wp-content/uploads/2024/10/800x600-RAM_1.webp" 
+                             alt="Tecnología RAM">
+                        <p>Tecnología Moderna</p>
+                    </div>
+                    <div class="tarjeta-imagen">
+                        <img src="https://static.s123-cdn-static-c.com/uploads/3399482/2000_5ea77470c5e0d.png" 
+                             alt="Diseño Creativo">
+                        <p>Diseño Creativo</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <footer class="pie-pagina">
+        <p>&copy; 2025 Mi Sitio Web. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="js/funciones.js"></script>
+</body>
+</html>

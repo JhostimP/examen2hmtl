@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | Mi Sitio Web</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <div class="contenedor">
+        <!-- Menú lateral -->
+        <nav class="menu-lateral">
+            <h2>Menú</h2>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="productos.html">Productos</a></li>
+                <li><a href="servicios.html">Servicios</a></li>
+                <li><a href="contacto.html" class="activo">Contacto</a></li>
+            </ul>
+        </nav>
+
+        <!-- Contenido principal -->
+        <main class="contenido-principal">
+            <h1>Contacto</h1>
+            
+            <div class="contacto-grid">
+                <div class="informacion-contacto">
+                    <h2>Información de Contacto</h2>
+                    <div class="info-item">
+                        <span class="info-icono">📍</span>
+                        <div>
+                            <strong>Dirección:</strong>
+                            <p>Calle P #7, Santo Doming, Republica Dominicana</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-icono">📞</span>
+                        <div>
+                            <strong>Teléfono:</strong>
+                            <p>+1 (809) 555-1234</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-icono">✉️</span>
+                        <div>
+                            <strong>Email:</strong>
+                            <p>jhostim14@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-icono">⏰</span>
+                        <div>
+                            <strong>Horario:</strong>
+                            <p>Lunes a Viernes: 9:00 - 18:00</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="formulario-contacto">
+                    <h2>Envíanos un Mensaje</h2>
+                    <form id="formContacto">
+                        <div class="campo-formulario">
+                            <label for="nombre">Nombre completo:</label>
+                            <input type="text" id="nombre" name="nombre" required>
+                        </div>
+                        <div class="campo-formulario">
+                            <label for="email">Email:</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="campo-formulario">
+                            <label for="telefono">Teléfono:</label>
+                            <input type="tel" id="telefono" name="telefono">
+                        </div>
+                        <div class="campo-formulario">
+                            <label for="asunto">Asunto:</label>
+                            <select id="asunto" name="asunto" required>
+                                <option value="">Selecciona un asunto</option>
+                                <option value="consulta">Consulta general</option>
+                                <option value="soporte">Soporte técnico</option>
+                                <option value="ventas">Ventas</option>
+                                <option value="reclamo">Reclamo</option>
+                            </select>
+                        </div>
+                        <div class="campo-formulario">
+                            <label for="mensaje">Mensaje:</label>
+                            <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-enviar">Enviar Mensaje</button>
+                    </form>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <footer class="pie-pagina">
+        <p>&copy; 2025 Mi Sitio Web. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="js/funciones.js"></script>
+</body>
+</html>
